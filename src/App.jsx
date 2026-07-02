@@ -24,7 +24,7 @@ function App() {
     try {
       const response =
         await axios.post(
-          "http://127.0.0.1:8000/api/parse",
+         "https://ignite-resume-parser-8coc.vercel.app/api/parse",
           formData
         );
 
@@ -53,7 +53,7 @@ function App() {
 
       const response =
         await axios.post(
-          "http://127.0.0.1:8000/api/report",
+         "https://ignite-resume-parser-8coc.vercel.app/api/report",
           result,
           {
             responseType: "blob"
